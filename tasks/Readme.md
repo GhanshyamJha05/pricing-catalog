@@ -51,3 +51,9 @@ Task documents must not contain:
 - maintainer-only scoring inputs
 
 Those belong to the private evaluation process.
+
+## Completion
+
+When a pull request that changes a task's `target_connector` directory is
+merged into `main`, the `Mark task completed` workflow adds `# COMPLETED`
+below that task's front matter. Completed tasks should not be picked.
